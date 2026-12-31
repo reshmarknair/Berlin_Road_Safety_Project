@@ -11,7 +11,7 @@ Pedestrians and cyclists are Berlin's most vulnerable road users. Where are they
 
 - [x] Project folder set up
 - [x] Raw data downloaded (all must-have datasets)
-- [ ] Data cleaned
+- [x] Data cleaned
 - [ ] Analysis
 - [ ] Map app
 - [ ] Final presentation
